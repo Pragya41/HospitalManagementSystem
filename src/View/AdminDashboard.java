@@ -4,10 +4,7 @@
  */
 package View;
 
-/**
- *
- * @author harek
- */
+
 public class AdminDashboard extends javax.swing.JPanel {
 
     /**

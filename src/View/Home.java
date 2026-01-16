@@ -4,10 +4,7 @@
  */
 package View;
 
-/**
- *
- * @author harek
- */
+
 public class Home extends javax.swing.JPanel {
 
     /**

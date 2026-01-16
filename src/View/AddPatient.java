@@ -4,10 +4,7 @@
  */
 package View;
 
-/**
- *
- * @author harek
- */
+
 public class AddPatient extends javax.swing.JPanel {
 
     /**
